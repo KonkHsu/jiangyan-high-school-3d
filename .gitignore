@@ -1,0 +1,19 @@
+# Local Blender and render output
+*.blend[0-9]*
+*.blend@
+*.blend~
+/渲染/
+/预览/
+__pycache__/
+*.py[cod]
+.DS_Store
+._*
+.work/
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.zip
+*.mp4
+*.mov
