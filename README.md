@@ -58,3 +58,13 @@ blender --background --factory-startup --python-exit-code 1 --python "姜堰中�
 - [校界与道路](https://www.openstreetmap.org/way/448900858) © OpenStreetMap contributors，[ODbL](https://www.openstreetmap.org/copyright) · [Esri World Imagery](https://www.arcgis.com/home/item.html?id=10df2279f9684e4a9f6a7f08febac2a9)
 
 </details>
+
+## 使用许可
+
+欢迎免费修改和分享，**仅限非商业用途**。模型与渲染图采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)，建模脚本和漫游程序适用[非商业代码许可](LICENSE.md#代码)。分享时请保留作者署名和许可说明，改过的地方请一并注明。
+
+分享修改后的模型或图片时，可以这样署名。
+
+> 《[江苏省姜堰中学 · 校园漫游](https://github.com/KonkHsu/jiangyan-high-school-3d)》© 2026 KonkHsu，采用 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)。本版调整了光照和材质。
+
+请按实际情况替换示例中的改动说明。第三方资料沿用各自的许可，详见[完整使用条款](LICENSE.md)。
