@@ -17,6 +17,21 @@
 
 用 **W A S D** 行走，拖动鼠标转向。按 **R** 回到南门，按 **?** 查看全部操作。使用触屏时，左手拖动摇杆，右手滑动画面，点右上角的地图切换地点。
 
+## 校园渲染图
+
+<p align="center">
+  <a href="renders/31-courtyard.jpg"><img src="renders/31-courtyard.jpg" width="49%" alt="采光庭院旁的教学楼与圆窗" title="采光庭院" /></a>
+  <a href="renders/09-staircase.jpg"><img src="renders/09-staircase.jpg" width="49%" alt="连接各层外廊的东向旋梯" title="东向旋梯" /></a>
+</p>
+<p align="center">
+  <a href="renders/22-corridor.jpg"><img src="renders/22-corridor.jpg" width="49%" alt="阳光穿过砖红色立柱，落在教室外的走廊上" title="教学楼外廊" /></a>
+  <a href="renders/19-classroom.jpg"><img src="renders/19-classroom.jpg" width="49%" alt="从教室后排望向讲台和黑板上的方圆图示" title="教室后排" /></a>
+</p>
+<p align="center">
+  <a href="renders/40-gymnasium.jpg"><img src="renders/40-gymnasium.jpg" width="49%" alt="体育馆二层的会场、舞台与看台" title="体育馆二层" /></a>
+  <a href="renders/37-north-gate.jpg"><img src="renders/37-north-gate.jpg" width="49%" alt="从广茂路望向北门的校名墙和穹顶" title="广茂路北门" /></a>
+</p>
+
 ## 模型与资料
 
 教室里的板书、课表、家具和房间用途均为示意。模型仅供参观，不能作为实地导航或测量依据。
